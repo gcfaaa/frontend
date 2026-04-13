@@ -17,7 +17,9 @@ const logout = () => {
 			<div class="flex flex-col gap-6">
 				<div>
 					<h1 class="text-3xl font-semibold text-slate-900">首页</h1>
-					<p class="mt-2 text-slate-600">欢迎进入管理系统，您已登录成功。</p>
+					<p class="mt-2 text-slate-600">
+						欢迎进入管理系统，2222222222222您已登录成功。
+					</p>
 				</div>
 
 				<div class="grid gap-4 sm:grid-cols-[1fr_auto] items-center">
